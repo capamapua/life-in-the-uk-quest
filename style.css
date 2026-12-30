@@ -114,3 +114,8 @@ l-es,.es l-en{display:none}.es l-es{display:inline}
 .mis .top .stars .ico{width:27px;height:27px;margin:6px 6px 0 0}.mis .top .stars .off{filter:grayscale(1) brightness(.75)}
 @media(max-width:420px){.stats b{font-size:17px;letter-spacing:-1px}}
 button,a{touch-action:manipulation}
+
+.mh{margin-top:20px;font:700 27px/1 var(--ui)}.facts.more{font-size:22px;gap:10px}.facts.more li::before{background:var(--sea)}
+.why{border:3px solid var(--ink);background:#fff;padding:12px 14px;text-align:left;font-size:21px;line-height:1.15}.why.ok{background:#e3f8df;border-color:var(--green)}
+.why h4{margin:0 0 8px;font:700 24px/1.05 var(--ui)}.why ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.why li>b{display:block;font:700 23px/1.1 var(--ui);margin-bottom:2px}.why.ok li>b{color:#1f6a35}.why p{margin:8px 0 0}
+.fb{scroll-margin:96px 0 8px}@media(max-width:860px){.fb{scroll-margin-top:124px}}.fb .next{position:sticky;bottom:0;background:var(--cream);padding:8px 0 10px}
